@@ -41,10 +41,12 @@ export function PricingSection() {
 
         <Reveal delay={120} className="stack-sm">
           <h3 className="pricingGroup">{p.handlersGroup}</h3>
-          <div className="pricingRow">
+          <div className="pricingRow is-three">
+            <PriceCard plan={p.free} />
             <PriceCard plan={p.handler} perMonth={p.perMonth} />
             <PriceCard plan={p.student} />
           </div>
+          <p className="small">{p.extraDog}</p>
         </Reveal>
       </div>
     </section>
