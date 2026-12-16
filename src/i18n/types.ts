@@ -77,8 +77,11 @@ export interface Strings {
     starter: Plan;
     coach: Plan;
     extra: Plan;
+    auditor: Plan;
     handler: Plan;
+    free: Plan;
     student: Plan;
+    extraDog: string;
   };
   cta: { title: string; lead: string; consent: string; privacy: string; emailIntro: string };
   faq: { kicker: string; items: { q: string; a: string }[] };
