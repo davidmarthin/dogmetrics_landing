@@ -134,6 +134,7 @@ export const nl: Strings = {
     starter: { name: "Coach", price: "€ 30", body: "Inclusief 2 eigen honden en 2 cursisten. Een laagdrempelige manier om DogMetrics met je eigen lessen te proberen." },
     coach: { name: "Coach Plus", price: "€ 50", body: "Inclusief 2 eigen honden en tot 15 cursisten. Voor coaches met regelmatige online lessen." },
     extra: { name: "Extra cursisten", price: "+€ 15", body: "Voeg 10 cursisten toe aan Coach Plus, zo vaak als nodig." },
+    auditor: { name: "Toehoorders", price: "+€ 15", body: "Voeg 50 plaatsen voor toehoorders toe aan Coach of Coach Plus. Toehoorders volgen je cursusmateriaal en Q&A, zonder video's te uploaden of persoonlijke feedback te krijgen." },
     handler: {
       name: "Geleider",
       price: "€ 15",

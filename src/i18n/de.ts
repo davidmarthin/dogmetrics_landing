@@ -134,6 +134,7 @@ export const de: Strings = {
     starter: { name: "Trainer", price: "30 €", body: "Inklusive 2 eigene Hunde und 2 Schüler. Ein risikoarmer Weg, DogMetrics mit deinem eigenen Unterricht auszuprobieren." },
     coach: { name: "Trainer Plus", price: "50 €", body: "Inklusive 2 eigene Hunde und bis zu 15 Schüler. Für Trainer mit regelmäßigem Online-Unterricht." },
     extra: { name: "Weitere Schüler", price: "+15 €", body: "10 weitere Schüler zu Trainer Plus hinzufügen, so oft du willst." },
+    auditor: { name: "Zuschauer", price: "+15 €", body: "50 Zuschauerplätze zu Trainer oder Trainer Plus hinzufügen. Zuschauer verfolgen dein Kursmaterial und die Fragen und Antworten, ohne Videos hochzuladen oder individuelles Feedback zu bekommen." },
     handler: {
       name: "Hundeführer",
       price: "15 €",

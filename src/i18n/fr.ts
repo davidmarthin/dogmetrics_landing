@@ -134,6 +134,7 @@ export const fr: Strings = {
     starter: { name: "Coach", price: "30 €", body: "2 de vos chiens et 2 élèves inclus. Une façon sans risque d'essayer DogMetrics avec vos propres cours." },
     coach: { name: "Coach Plus", price: "50 €", body: "2 de vos chiens et jusqu'à 15 élèves inclus. Pour les coachs qui donnent des cours en ligne réguliers." },
     extra: { name: "Élèves supplémentaires", price: "+15 €", body: "Ajoutez 10 élèves à Coach Plus, autant de fois que nécessaire." },
+    auditor: { name: "Auditeurs", price: "+15 €", body: "Ajoutez 50 places d'auditeur à Coach ou Coach Plus. Les auditeurs suivent le contenu et les questions-réponses de votre cours, sans envoyer de vidéos ni recevoir de retour individuel." },
     handler: {
       name: "Conducteur",
       price: "15 €",

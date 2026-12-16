@@ -77,6 +77,7 @@ export interface Strings {
     starter: Plan;
     coach: Plan;
     extra: Plan;
+    auditor: Plan;
     handler: Plan;
     free: Plan;
     student: Plan;

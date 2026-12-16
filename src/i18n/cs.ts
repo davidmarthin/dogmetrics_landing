@@ -134,6 +134,7 @@ export const cs: Strings = {
     starter: { name: "Trenér", price: "30 €", body: "Zahrnuje 2 vlastní psy a 2 studenty. Nenáročný způsob, jak vyzkoušet DogMetrics s vlastními lekcemi." },
     coach: { name: "Trenér Plus", price: "50 €", body: "Zahrnuje 2 vlastní psy a až 15 studentů. Pro trenéry s pravidelnou online výukou." },
     extra: { name: "Další studenti", price: "+15 €", body: "Přidejte 10 dalších studentů k tarifu Trenér Plus, kolikrát potřebujete." },
+    auditor: { name: "Posluchači", price: "+15 €", body: "Přidejte 50 míst pro posluchače k tarifu Trenér nebo Trenér Plus. Posluchači sledují materiály a otázky vašeho kurzu, bez nahrávání videí a bez individuální zpětné vazby." },
     handler: {
       name: "Psovod",
       price: "15 €",
